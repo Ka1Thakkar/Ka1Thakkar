@@ -1,6 +1,6 @@
 ## Hi, I'm Ka1Thakkar
 
-I am a Software Engineer and a BITS Pilani graduate in Electronics and Instrumentation. I enjoy working on diverse projects, focusing on creating practical solutions.
+I am a Software Engineer with a bachelor's degree in Electronics and Instrumentation and an MSc in Physics. I enjoy working on diverse projects, focusing on creating practical solutions.
 
 ### Featured
 
@@ -16,7 +16,7 @@ An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes a
 
 - **[ElectionSeva](https://github.com/Ka1Thakkar/ElectionSeva):** A platform for the Election Commission and voters. Officials get real-time station data and suggested staff and booth counts; voters get navigation to their station and live queue status.
 
-- **[SSMS Mess Menu](https://ssms-pilani.in/)** ([code](https://github.com/Ka1Thakkar/bppc-mess-menu)): The weekly mess menu site used by students at BITS Pilani, built for SSMS.
+- **[SSMS Mess Menu](https://ssms-pilani.in/)** ([code](https://github.com/Ka1Thakkar/bppc-mess-menu)): A weekly mess menu site that students use to check their meals, built for SSMS.
 
 Always learning, building, and open to collaboration.
 
@@ -24,7 +24,7 @@ Always learning, building, and open to collaboration.
 
 ###
 
-<p align="left">My name is Kavan Thakkar and I'm a Full Stack Developer, from India. I am currently majoring in Electronics and Instrumentation Engineering from BITS, Pilani.</p>
+<p align="left">My name is Kavan Thakkar and I'm a Full Stack Developer, from India.</p>
 
 ###
 
