@@ -1,16 +1,22 @@
 ## Hi, I'm Ka1Thakkar
 
-I am a Software Developer and an Electronics undergraduate from BITS Pilani. I enjoy working on diverse projects, focusing on creating practical solutions. Some of my key projects include:
+I am a Software Developer and an Electronics undergraduate from BITS Pilani. I enjoy working on diverse projects, focusing on creating practical solutions.
 
-- **[ElectionSeva](https://github.com/Ka1Thakkar/ElectionSeva):**  A comprehensive platform designed to streamline election processes for both the Election Commission and voters.
+### ✨ Featured
 
-- **[UrbanDiscover](https://github.com/Ka1Thakkar/UrbanDiscover):**  A travel planning tool that helps users discover and plan their urban adventures.
+**[Leaflogue](https://github.com/Ka1Thakkar/leaflogue)** · [website](https://leaflogue-docs.vercel.app/) · [downloads](https://github.com/Ka1Thakkar/leaflogue/releases)
 
-- **[Leaflogue](https://leaflogue.vercel.app/):** Leaflogue is a reader-focused social reading platform designed for privacy and AI-assisted book discovery. The project features customizable bookshelves, structured reviews, highlights, and automated recommendations using the Google Books API and Gemini, all within a clean Next.js web app.
+An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes and reflections you keep from books, films, shows, music and games. It imports highlights from Kindle, Kobo, KOReader and more, connects ideas across works with threads, collections and tags, and works fully offline without an account. Sync through your own PostgreSQL or Convex and a bring-your-own-key AI assistant are both optional.
 
-- **[Machine_Failure_Prediction](https://github.com/Ka1Thakkar/Machine_Failure_Prediction):**  A data-driven project focused on predicting machine failures using machine learning techniques. This project demonstrates expertise in data analysis, model training, and the application of predictive analytics to real-world scenarios.
+### 🛠️ Other projects
 
-- **[bppc-mess-menu](https://www.ssms-pilani.in/):**  A website designed to display the weekly mess menu for BITS Pilani. This project simplifies the process of checking daily meals, making it easier for students to plan their meals on campus.
+- **[Data in Motion](https://github.com/Ka1Thakkar/netapp-hackathon):** A multi-cloud data management prototype built for the NetApp hackathon. A Python policy and analytics service and a Go data mover talk over Kafka, tiering and migrating data across storage based on live access patterns, with checksum-verified, atomic moves.
+
+- **[Machine Failure Prediction](https://github.com/Ka1Thakkar/Machine_Failure_Prediction):** A predictive maintenance model that forecasts machine failures 10 days ahead with 94.6% accuracy. It uses Mahalanobis-distance anomaly detection and moves from a Bi-LSTM with attention to a Transformer for time-series forecasting.
+
+- **[ElectionSeva](https://github.com/Ka1Thakkar/ElectionSeva):** A platform for the Election Commission and voters. Officials get real-time station data and suggested staff and booth counts; voters get navigation to their station and live queue status.
+
+- **[SSMS Mess Menu](https://ssms-pilani.in/)** ([code](https://github.com/Ka1Thakkar/bppc-mess-menu)): The weekly mess menu site used by students at BITS Pilani, built for SSMS.
 
 Always learning, building, and open to collaboration.
 
