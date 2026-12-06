@@ -2,13 +2,13 @@
 
 I am a Software Engineer and a BITS Pilani graduate in Electronics and Instrumentation. I enjoy working on diverse projects, focusing on creating practical solutions.
 
-### ✨ Featured
+### Featured
 
 **[Leaflogue](https://github.com/Ka1Thakkar/leaflogue)** · [website](https://leaflogue-docs.vercel.app/) · [downloads](https://github.com/Ka1Thakkar/leaflogue/releases)
 
 An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes and reflections you keep from books, films, shows, music and games. It imports highlights from Kindle, Kobo, KOReader and more, connects ideas across works with threads, collections and tags, and works fully offline without an account. Sync through your own PostgreSQL or Convex and a bring-your-own-key AI assistant are both optional.
 
-### 🛠️ Other projects
+### Other projects
 
 - **[Data in Motion](https://github.com/Ka1Thakkar/netapp-hackathon):** A multi-cloud data management prototype built for the NetApp hackathon. A Python policy and analytics service and a Go data mover talk over Kafka, tiering and migrating data across storage based on live access patterns, with checksum-verified, atomic moves.
 
