@@ -20,7 +20,7 @@ An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes a
 
 Always learning, building, and open to collaboration.
 
-<!---<h1 align="left">Hey 👋 What's up?</h1>
+<!---<h1 align="left">Hey, what's up?</h1>
 
 ###
 
@@ -32,7 +32,7 @@ Always learning, building, and open to collaboration.
 
 ###
 
-<p align="left"><b>🎯 Goals: </b> As a driven and passionate Full Stack Developer, here are some of my current and future goals:<ul><li><b>Open Source Contributions:</b> Actively contributing to open source projects and collaborating with the global developer community.</li><li><b>Learning New Technologies:</b> Continuously learning and experimenting with new languages, frameworks, and tools to stay current in the ever-evolving tech landscape.</li><li><b>Building Scalable Applications:</b> Developing highly scalable and performant applications that can handle increasing loads and provide a seamless user experience.</li><li><b>Participating in Hackathons:</b> Engaging in hackathons to challenge myself, innovate, and work alongside other talented developers.</li><li><b>Mentorship and Community Engagement:</b> Mentoring aspiring developers and participating in tech meetups, workshops, and conferences to share knowledge and grow my network.</li><li><b>Building a Personal Brand:</b> Enhancing my online presence through a personal blog, social media, and speaking engagements.</li></ul></p>
+<p align="left"><b>Goals: </b> As a driven and passionate Full Stack Developer, here are some of my current and future goals:<ul><li><b>Open Source Contributions:</b> Actively contributing to open source projects and collaborating with the global developer community.</li><li><b>Learning New Technologies:</b> Continuously learning and experimenting with new languages, frameworks, and tools to stay current in the ever-evolving tech landscape.</li><li><b>Building Scalable Applications:</b> Developing highly scalable and performant applications that can handle increasing loads and provide a seamless user experience.</li><li><b>Participating in Hackathons:</b> Engaging in hackathons to challenge myself, innovate, and work alongside other talented developers.</li><li><b>Mentorship and Community Engagement:</b> Mentoring aspiring developers and participating in tech meetups, workshops, and conferences to share knowledge and grow my network.</li><li><b>Building a Personal Brand:</b> Enhancing my online presence through a personal blog, social media, and speaking engagements.</li></ul></p>
 
 ###
 
