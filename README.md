@@ -1,6 +1,6 @@
 ## Hi, I'm Ka1Thakkar
 
-I am a Software Developer and an Electronics undergraduate from BITS Pilani. I enjoy working on diverse projects, focusing on creating practical solutions.
+I am a Software Engineer and a BITS Pilani graduate in Electronics and Instrumentation. I enjoy working on diverse projects, focusing on creating practical solutions.
 
 ### ✨ Featured
 
