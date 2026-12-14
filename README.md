@@ -1,16 +1,26 @@
 ## Hi, I'm Ka1Thakkar
 
-I am a Software Engineer with a bachelor's degree in Electronics and Instrumentation and an MSc in Physics. I enjoy working on diverse projects, focusing on creating practical solutions.
+I am a Software Engineer with a bachelor's degree in Electronics and Instrumentation and an MSc in Physics. I enjoy working on diverse projects, focusing on creating practical solutions. I write about what I build, read and watch at [ka1thakkar.com](https://ka1thakkar.com).
 
 ### Featured
 
-**[Leaflogue](https://github.com/Ka1Thakkar/leaflogue)** · [website](https://leaflogue-docs.vercel.app/) · [downloads](https://github.com/Ka1Thakkar/leaflogue/releases)
+**[Leaflogue](https://github.com/Ka1Thakkar/leaflogue)** · [website](https://leaflogue.ka1thakkar.com/) · [docs](https://leaflogue.ka1thakkar.com/start/install/) · [downloads](https://github.com/Ka1Thakkar/leaflogue/releases)
 
-An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes and reflections you keep from books, films, shows, music and games. It imports highlights from Kindle, Kobo, KOReader and more, connects ideas across works with threads, collections and tags, and works fully offline without an account. Sync through your own PostgreSQL or Convex and a bring-your-own-key AI assistant are both optional.
+An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes and notes you keep from books, films, shows, music and games. It imports highlights from six e-reader families and Letterboxd, connects ideas across works with threads, collections and tags, and works fully offline without an account. Sync goes only to a backend you run, and there's a web app you can host yourself.
+
+### Building now
+
+- **[Montague](https://github.com/Ka1Thakkar/montague):** A local-first video editor built around the AI agent you already use. You say what you want, the agent edits the timeline, and you review every change before anything renders. Early: timeline editing and GPU preview work on macOS. Rust, Tauri, wgpu.
+
+- **[Deaddrop](https://github.com/Ka1Thakkar/deaddrop):** SQLite sync where each user brings the backend, down to a shared Dropbox or iCloud folder, with nothing in between that understands the data. A deterministic simulator throws crashes, clock skew, lost files and storage rollbacks at it across thousands of seeds. Early and unreleased.
+
+- **[Vanwinkle](https://github.com/Ka1Thakkar/vanwinkle):** Upgrade-path testing for apps that ship a SQLite database. It rebuilds every schema version from git history and checks that each one upgrades cleanly, survives being killed mid-migration, and that an older release refuses a newer database without damaging it.
+
+- **[Marco](https://github.com/Ka1Thakkar/marco):** Finds the state machines in a codebase with static analysis, no LLM, and draws them with the source line behind every arrow, so you can see what each edit, yours or an agent's, changed. Rust, tree-sitter, ast-grep.
 
 ### Other projects
 
-- **[Data in Motion](https://github.com/Ka1Thakkar/netapp-hackathon):** A multi-cloud data management prototype. A Python policy and analytics service and a Go data mover talk over Kafka, tiering and migrating data across storage based on live access patterns, with checksum-verified, atomic moves.
+- **Snowbird:** A prototype that watches how data is used and moves it between hot, warm and cold storage. A Python policy service and a Go data mover talk over Kafka, and every move is copied, checked and switched over before the old copy is deleted.
 
 - **[Machine Failure Prediction](https://github.com/Ka1Thakkar/Machine_Failure_Prediction):** A predictive maintenance model that forecasts machine failures 10 days ahead with 94.6% accuracy. It uses Mahalanobis-distance anomaly detection and moves from a Bi-LSTM with attention to a Transformer for time-series forecasting.
 
