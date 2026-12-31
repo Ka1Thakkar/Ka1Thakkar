@@ -22,9 +22,9 @@ An open-source, local-first desktop app (macOS, Windows, Linux) for the quotes a
 
 - **Snowbird:** A prototype that watches how data is used and moves it between hot, warm and cold storage. A Python policy service and a Go data mover talk over Kafka, and every move is copied, checked and switched over before the old copy is deleted.
 
-- **[Machine Failure Prediction](https://github.com/Ka1Thakkar/Machine_Failure_Prediction):** A predictive maintenance model that forecasts machine failures 10 days ahead with 94.6% accuracy. It uses Mahalanobis-distance anomaly detection and moves from a Bi-LSTM with attention to a Transformer for time-series forecasting.
+- **[Machine Failure Prediction](https://github.com/Ka1Thakkar/Machine_Failure_Prediction):** A team project on predictive maintenance. It compares ways to spot unusual readings in industrial sensor data, such as Mahalanobis distance, isolation forests and autoencoders, and tries LSTM-based models for forecasting failures.
 
-- **[ElectionSeva](https://github.com/Ka1Thakkar/ElectionSeva):** A platform for the Election Commission and voters. Officials get real-time station data and suggested staff and booth counts; voters get navigation to their station and live queue status.
+- **[ElectionSeva](https://github.com/Ka1Thakkar/ElectionSeva):** A hackathon prototype for planning polling booths on a map. It scores locations by nearby emergency services, suggests staff and booth counts, and shows voters the route to their booth. Crowd and queue figures are simulated.
 
 - **[SSMS Mess Menu](https://ssms-pilani.in/)** ([code](https://github.com/Ka1Thakkar/bppc-mess-menu)): A weekly mess menu site that students use to check their meals, built for SSMS.
 
